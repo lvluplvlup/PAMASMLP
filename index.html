@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>F5M Accounts Database</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🔥 F5M Fake Accounts Database</h1>
+
+<div class="controls">
+    <input type="text" id="searchInput" placeholder="بحث بالاسم أو UID">
+    <button onclick="searchData()">بحث</button>
+</div>
+
+<p>عدد الحسابات: <span id="totalCount">0</span></p>
+
+<table>
+    <thead>
+        <tr>
+            <th>UID</th>
+            <th>Name</th>
+            <th>Level</th>
+            <th>Region</th>
+            <th>Password</th>
+        </tr>
+    </thead>
+    <tbody id="tableBody"></tbody>
+</table>
+
+<div class="pagination">
+    <button onclick="prevPage()">السابق</button>
+    <span id="pageInfo"></span>
+    <button onclick="nextPage()">التالي</button>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
